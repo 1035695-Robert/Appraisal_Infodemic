@@ -45,7 +45,7 @@ public class Response : MonoBehaviour
     {
         Debug.Log("correct");
         targetRequest.hasResponded = true;
-        StatSlider.instance.SetStats("Correct");
+        Stats.CheckAnswers("Correct");
         NextRequest.instance.CompletedRequests(targetRequest.index, targetRequest.waitTime);
         gameObject.SetActive(false);
     }
@@ -54,7 +54,7 @@ public class Response : MonoBehaviour
     {
         Debug.Log("incorrect");
         targetRequest.hasResponded = true;
-        StatSlider.instance.SetStats("Incorrect");
+        Stats.CheckAnswers("Incorrect");
         NextRequest.instance.CompletedRequests(targetRequest.index, targetRequest.waitTime);
         gameObject.SetActive(false);
     }

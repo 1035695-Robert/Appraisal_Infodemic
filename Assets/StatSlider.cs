@@ -4,52 +4,70 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class StatSlider : MonoBehaviour
+
+public static class Stats
 {
-    public static StatSlider instance;
+    public static int correct;
+    public static int incorrect;
+    public static int totalRequests;
 
-    public void Awake()
+    public static int Correct
     {
-        if (instance != null && instance != this)
-        {
-            Destroy(this);
-            return;
-        }
-
-        instance = this;
+        get => correct;
+        set => correct = value;
     }
 
-    public static Action<string> OnUpdateStats;
+    public static int Incorrect
+    {
+        get => incorrect;
+        set => incorrect = value;
+    }
+
+    public static int TotalRequests
+    {
+        get => totalRequests;
+        set => totalRequests = value;
+    }
+
+    public static void CheckAnswers(string requestState)
+    {
+        totalRequests++;
+        switch (requestState)
+        {
+            case "Correct":
+                Correct++;
+                break;
+            case "Incorrect":
+                Incorrect++;
+                break;
+        }
+        
+    }
+}
+
+public class StatSlider : MonoBehaviour
+{
+
+    public static Action OnUpdateStats;
     public Slider correctSlider;
     public Slider IncorrectSlider;
 
-    [SerializeField] private int _correct;
-    [SerializeField] private int _incorrect;
-    [SerializeField] private int TotalRequests;
 
     private void OnEnable()
     {
         OnUpdateStats += SetStats;
+        SetStats();
     }
 
-    public void SetStats(string requestState)
+    public void SetStats()
     {
         Debug.Log("set statistics");
-        TotalRequests++;
-        correctSlider.maxValue = TotalRequests;
-        IncorrectSlider.maxValue = TotalRequests;
 
-        switch (requestState)
-        {
-            case "Correct":
-                _correct++;
-                correctSlider.value = _correct;
-                break;
-            case "Incorrect":
-                _incorrect++;
-                IncorrectSlider.value = _incorrect;
-                break;
-        }
+        correctSlider.maxValue = Stats.totalRequests;
+        correctSlider.value = Stats.correct;
+        
+        IncorrectSlider.maxValue = Stats.TotalRequests;
+        IncorrectSlider.value = Stats.incorrect;
     }
 
     private void OnDisable()
