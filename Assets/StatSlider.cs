@@ -41,6 +41,7 @@ public static class Stats
                 Incorrect++;
                 break;
         }
+        StatSlider.OnUpdateStats?.Invoke();
         
     }
 }
@@ -63,6 +64,7 @@ public class StatSlider : MonoBehaviour
     {
         Debug.Log("set statistics");
 
+        if (Stats.totalRequests == 0) return;
         correctSlider.maxValue = Stats.totalRequests;
         correctSlider.value = Stats.correct;
         

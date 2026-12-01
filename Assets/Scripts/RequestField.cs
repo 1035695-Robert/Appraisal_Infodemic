@@ -11,6 +11,7 @@ public class RequestField : MonoBehaviour
     [SerializeField] private GameObject responseField;
 
     [SerializeField] private ScrollRect  scrollbar;
+   
     private void OnEnable()
     {
         EventManager.OnRequestUpdate += UpdateRequest;
@@ -30,7 +31,7 @@ public class RequestField : MonoBehaviour
     
     private void UpdateFontSize()
     {
-        requestTitle.fontSize = GameManager.instance.fontSize * 1.5f;
+        //requestTitle.fontSize = GameManager.instance.fontSize * 1.5f;
         textField.fontSize = GameManager.instance.fontSize;
     }
     

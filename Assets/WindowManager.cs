@@ -16,7 +16,6 @@ public class WindowManager : MonoBehaviour
         }
 
         instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     #region Toggle Window State

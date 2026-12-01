@@ -13,6 +13,8 @@ public class ArticleSettings : MonoBehaviour
    {
       EventManager.OnFontSizeUpdate += FontUpdateSize;
       EventManager.OnToggleHints += Hints;
+      
+      FontUpdateSize();
       Hints();
    }
 
@@ -31,5 +33,6 @@ public class ArticleSettings : MonoBehaviour
    private void OnDisable()
    {
       EventManager.OnFontSizeUpdate -= FontUpdateSize;
+      EventManager.OnToggleHints -= Hints;
    }
 }

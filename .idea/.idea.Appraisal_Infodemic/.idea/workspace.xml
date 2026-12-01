@@ -12,10 +12,28 @@
   <component name="ChangeListManager">
     <list default="true" id="db9f1b1b-f261-43b9-b267-586c2e68117d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Appraisal_Infodemic/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Appraisal_Infodemic/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Response.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Response.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunInfo.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunInfo.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunSettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunSettings.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/WindowScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/WindowScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/ArticleSettings.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/ArticleSettings.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EmailAndRequestManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EmailAndRequestManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/NextRequest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/NextRequest.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Request.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Request.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/RequestField.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/RequestField.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/StatSlider.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/StatSlider.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/WindowManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/WindowManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/GraphicsSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/GraphicsSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -30,6 +48,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/CloseMenu.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/EventManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/ForwardClickToWIndow.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Notice.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/SceneLoad.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/EmailAndRequestManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/NextRequest.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Settings.cs" root0="FORCE_HIGHLIGHTING" />
@@ -43,61 +63,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000031030496" />
-      <entry key="S2" value="1.013158672032751" />
-      <entry key="S5" value="1.3637425536508863" />
-      <entry key="S10" value="2.319584179563032" />
-      <entry key="S30" value="6.156275575596339" />
-      <entry key="S60" value="9.996745997851143" />
-      <entry key="M2" value="13.508859658372005" />
-      <entry key="M5" value="17.127342183460165" />
-      <entry key="M10" value="21.297734844218336" />
-      <entry key="M15" value="26.523896880521388" />
-      <entry key="M30" value="42.756671427332016" />
-      <entry key="H1" value="62.81274405288845" />
-      <entry key="H2" value="80.54950602323481" />
-      <entry key="H4" value="141.35139729534131" />
-      <entry key="D1" value="1532.7270194241764" />
-      <entry key="W1" value="2871.46251300364" />
+      <entry key="MS100" value="1.000681027180835" />
+      <entry key="MS500" value="1.2326124144257538" />
+      <entry key="S2" value="1.694477567882557" />
+      <entry key="S5" value="1.8642995069352335" />
+      <entry key="S10" value="1.9316464243732543" />
+      <entry key="S30" value="2.176146873928559" />
+      <entry key="S60" value="2.724977596172293" />
+      <entry key="M2" value="4.2000805598519495" />
+      <entry key="M5" value="9.270614031721433" />
+      <entry key="M10" value="26.26648939007281" />
+      <entry key="M15" value="50.84637538096989" />
+      <entry key="M30" value="120.2281412816163" />
+      <entry key="H1" value="209.78252273642093" />
+      <entry key="H2" value="298.3680159499146" />
+      <entry key="H4" value="399.99919431670594" />
+      <entry key="D1" value="1781.4107935144648" />
+      <entry key="W1" value="3201.3275506205223" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="6.185211086962927E-72" />
-      <entry key="MS500" value="5.7315344237602896E-15" />
-      <entry key="S2" value="2.751599153591334E-4" />
-      <entry key="S5" value="0.038505780461544126" />
-      <entry key="S10" value="0.24047486459469783" />
-      <entry key="S30" value="1.5452673246050954" />
-      <entry key="S60" value="3.079167189612464" />
-      <entry key="M2" value="4.567214940907044" />
-      <entry key="M5" value="6.172072516869274" />
-      <entry key="M10" value="7.942281670751748" />
-      <entry key="M15" value="9.757320862686123" />
-      <entry key="M30" value="14.547659408150936" />
-      <entry key="H1" value="19.956867499361966" />
-      <entry key="H2" value="24.44256554697927" />
-      <entry key="H4" value="35.858089146142284" />
-      <entry key="D1" value="289.23728894245454" />
-      <entry key="W1" value="549.2262404191067" />
+      <entry key="MS100" value="2.2215530137414073E-6" />
+      <entry key="MS500" value="0.07401697574085203" />
+      <entry key="S2" value="0.5215942967649538" />
+      <entry key="S5" value="0.7707888865583346" />
+      <entry key="S10" value="0.8805517142760261" />
+      <entry key="S30" value="1.170969837268819" />
+      <entry key="S60" value="1.6606498802074066" />
+      <entry key="M2" value="2.462713909345173" />
+      <entry key="M5" value="4.259871709887699" />
+      <entry key="M10" value="7.629031146501731" />
+      <entry key="M15" value="11.630110799355354" />
+      <entry key="M30" value="22.592383126679117" />
+      <entry key="H1" value="38.24036982365657" />
+      <entry key="H2" value="55.678284555670125" />
+      <entry key="H4" value="75.88018146431155" />
+      <entry key="D1" value="329.5930070669133" />
+      <entry key="W1" value="604.681897336903" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.615851166441616E-14" />
-      <entry key="MS500" value="0.0024381465263719313" />
-      <entry key="S2" value="0.2315630532726447" />
-      <entry key="S5" value="0.8825646144748642" />
-      <entry key="S10" value="2.147865017919846" />
-      <entry key="S30" value="7.3701542102614725" />
-      <entry key="S60" value="12.810007230364642" />
-      <entry key="M2" value="17.895339636928107" />
-      <entry key="M5" value="23.208568605950674" />
-      <entry key="M10" value="29.186562136339855" />
-      <entry key="M15" value="36.23951927207245" />
-      <entry key="M30" value="57.27429705122583" />
-      <entry key="H1" value="82.74896947711076" />
-      <entry key="H2" value="104.97934808039622" />
-      <entry key="H4" value="177.20024136780776" />
-      <entry key="D1" value="1821.9523134796389" />
-      <entry key="W1" value="3420.6855007623953" />
+      <entry key="MS100" value="0.034676427124206606" />
+      <entry key="MS500" value="0.595936634994051" />
+      <entry key="S2" value="1.6878772229510954" />
+      <entry key="S5" value="2.34015139887032" />
+      <entry key="S10" value="2.64549687413322" />
+      <entry key="S30" value="3.2750967610584945" />
+      <entry key="S60" value="4.334232092603722" />
+      <entry key="M2" value="6.618998706320378" />
+      <entry key="M5" value="13.491289438216425" />
+      <entry key="M10" value="33.852923107234254" />
+      <entry key="M15" value="62.429075294786564" />
+      <entry key="M30" value="142.7696401320599" />
+      <entry key="H1" value="247.97795641270417" />
+      <entry key="H2" value="354.013230239845" />
+      <entry key="H4" value="475.85710783607664" />
+      <entry key="D1" value="2110.9894967742166" />
+      <entry key="W1" value="3806.00577304028" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -135,9 +155,9 @@
 }</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../GAD221\Appraisal_Infodemic.exe" />
+      <option name="EXE_PATH" value="$PROJECT_DIR$/../AppraisalInfodemic\Appraisal_Infodemic.exe" />
       <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\Robert Andren\Documents\GAD221" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\1035695\Documents\.git\AppraisalInfodemic" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
@@ -146,8 +166,8 @@
     </configuration>
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.72f1\Editor\Unity.exe" />
-      <option name="PROGRAM_PARAMETERS" value="-projectPath &quot;C:\Users\Robert Andren\Documents\.git\Appraisal_Infodemic&quot; -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\Robert Andren\Documents\.git\Appraisal_Infodemic" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\1035695\Documents\.git\Appraisal_Infodemic -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\1035695\Documents\.git\Appraisal_Infodemic" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
@@ -156,8 +176,8 @@
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.72f1\Editor\Unity.exe" />
-      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath &quot;C:\Users\Robert Andren\Documents\.git\Appraisal_Infodemic&quot; -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\Robert Andren\Documents\.git\Appraisal_Infodemic" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\1035695\Documents\.git\Appraisal_Infodemic -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\1035695\Documents\.git\Appraisal_Infodemic" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />

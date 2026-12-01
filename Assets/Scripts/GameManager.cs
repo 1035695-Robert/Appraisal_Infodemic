@@ -17,7 +17,6 @@ public class GameManager : MonoBehaviour
         }
 
         instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     [SerializeField] private Button settingButton;
@@ -30,6 +29,11 @@ public class GameManager : MonoBehaviour
     private void OnEnable()
     {
         settingButton.onClick.AddListener(ToggleMenu);
+    }
+
+    void Start()
+    {
+        NextRequest.instance.StartGame();
     }
 
     private void ToggleMenu()

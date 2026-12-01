@@ -25,13 +25,14 @@ public class Request : MonoBehaviour
     public string RequestMessageWithHints => requestMessageWithHints;
     public int Index => index;
     public float WaitTime => waitTime;
-
+    
     public bool hasResponded { get; set; }
     public bool hasBeenCompleted { get; set; }
     
     private Sprite profileImage;
     private Image profile;
 
+    bool isRead = false;
     private void OnEnable()
     {
         profileImage = Resources.Load<Sprite>("Sprites/Profile/" + emailName + " Icon");
@@ -46,14 +47,28 @@ public class Request : MonoBehaviour
         nameText.text = EmailName;
         subHeader = transform.Find("Info/SubHeader").GetComponent<TextMeshProUGUI>();
         subHeader.text = Header;
-        requestbutton = GetComponent<Button>();
+        if(requestbutton == null)
+        { 
+            requestbutton = GetComponent<Button>();
+            var block = requestbutton.colors;
+            block.normalColor = new Color32(255, 129, 129, 255);
+            requestbutton.colors = block;
+        }
 
         requestbutton.onClick.AddListener(SelectionRequest);
-        EventManager.OnFontSizeUpdate += OnFontChangeSize;
+        //EventManager.OnFontSizeUpdate += OnFontChangeSize;
     }
 
     public void SelectionRequest()
     {
+        if (!isRead)
+        {
+            var block = requestbutton.colors;
+            block.normalColor = new Color32(255, 255, 255, 255);
+            requestbutton.colors = block;
+            Notice.OnNotificationUpdateAction?.Invoke(-1);
+            isRead = true;
+        }
         if (WindowManager.instance.isMenuToggle)
             GameManager.instance.CloseMenu();
         
@@ -61,21 +76,21 @@ public class Request : MonoBehaviour
             EmailAndRequestManager.instance.SelectedRequest(this);
     }
 
-    private void OnFontChangeSize()
-    {
-        if (GameManager.instance.fontSize > 35) return;
-        nameText.fontSize = GameManager.instance.fontSize;
-        if (GameManager.instance.fontSize > 25)
-        {
-            subHeader.gameObject.SetActive(false);
-        }
-        else
-        {
-            subHeader.gameObject.SetActive(true);
-        }
-
-        subHeader.fontSize = GameManager.instance.fontSize / 2;
-    }
+    // private void OnFontChangeSize()
+    // {
+    //     if (GameManager.instance.fontSize > 35) return;
+    //     nameText.fontSize = GameManager.instance.fontSize;
+    //     if (GameManager.instance.fontSize > 25)
+    //     {
+    //         subHeader.gameObject.SetActive(false);
+    //     }
+    //     else
+    //     {
+    //         subHeader.gameObject.SetActive(true);
+    //     }
+    //
+    //     subHeader.fontSize = GameManager.instance.fontSize / 2;
+    // }
 
     private void OnDisable()
     {

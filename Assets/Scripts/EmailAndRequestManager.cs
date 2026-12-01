@@ -14,7 +14,7 @@ public class EmailAndRequestManager : MonoBehaviour
 {
     public static EmailAndRequestManager instance;
     [SerializeField] private Request _request;
-    public Request ActiveRequest => _request;
+    public Request ActiveRequest => _request;   
     
  
     private void Awake()

@@ -28,28 +28,34 @@ public class NextRequest : MonoBehaviour
         }
 
         instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     [SerializeField] private List<NextList> targetList = new List<NextList>();
-    
+
     public int RequestCompleted;
     public int previousIndex;
-    
+
+
+    public void StartGame()
+    {
+        StartCoroutine(CheckEmails(0, 2));
+    }
+
     public void ChecktoSendEmails(int index, float waitTime)
     {
-        if (targetList[index] == null) return;
+        if (index < 0||index >= targetList.Count || targetList[index] == null ) return;
         previousIndex = index;
         StartCoroutine(CheckEmails(index, waitTime));
     }
 
     public void CompletedRequests(int index, float waitTime)
     {
-        if(index < 0 || index >= targetList.Count)
+        if (index < 0 || index >= targetList.Count)
         {
             Debug.LogError("invalid index");
             return;
         }
+
         RequestCompleted++;
         Debug.Log(index + ":" + waitTime);
         Debug.Log(targetList[previousIndex].RequestList.Length + "requestCount");
@@ -58,43 +64,42 @@ public class NextRequest : MonoBehaviour
             Debug.Log("All requests completed");
             RequestCompleted = 0;
             StartCoroutine(CheckEmails(index, waitTime));
-            
         }
     }
 
     private IEnumerator CheckEmails(int index, float waitTime)
     {
-        if (targetList[index] == null) yield break;
+        if (targetList == null || index < 0 || index >= targetList.Count || targetList[index] == null) yield break;
 
         yield return new WaitForSeconds(waitTime);
-      
-
+        
         foreach (GameObject item in targetList[index].ArticleList)
         {
             item.SetActive(true);
-            
+
             var button = item.GetComponent<Button>();
-            if(!button.interactable)
+            if (!button.interactable)
             {
                 button.interactable = true;
             }
         }
 
-        foreach (GameObject item in targetList[index].RequestList)
-        {
-            item.SetActive(true);
-            AudioManager.OnAudioCallEvent?.Invoke("button1");
-            yield return new WaitForSeconds(1);
-        }
+        yield return StartCoroutine(ActivateItem(targetList[index].RequestList));
+        yield return StartCoroutine(ActivateItem(targetList[index].EmailList));
+    }
 
-        foreach (GameObject item in targetList[index].EmailList)
+    private IEnumerator ActivateItem(IEnumerable<GameObject> items)
+    {
+        foreach (GameObject item in items)
         {
+            if (item == null) continue;
             item.SetActive(true);
             AudioManager.OnAudioCallEvent?.Invoke("button1");
+            Notice.OnNotificationUpdateAction?.Invoke(+1);
             yield return new WaitForSeconds(1);
         }
     }
-    
+
     public void IncreaseCountOfRequestsDone()
     {
         Debug.Log("IncreaseCountOfRequestsDone");
