@@ -5,11 +5,23 @@ using Random = System.Random;
 
 public class AudioManager : MonoBehaviour
 {
+    public static AudioManager instance;
     [SerializeField] AudioSource source;
     [SerializeField] private AudioClip[] clips;
  
     public static Action<string> OnAudioCallEvent;
 
+    public void Awake()
+    {
+        if(instance != null && instance != this)
+            {
+            Destroy(this.gameObject);
+            return;
+            }
+
+        instance = this;
+        DontDestroyOnLoad(gameObject);
+    }
     private void OnEnable()
     {
         OnAudioCallEvent += PlayAudio;
